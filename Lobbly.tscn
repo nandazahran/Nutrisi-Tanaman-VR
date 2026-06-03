@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cefdtnp6pist4"]
+
+[ext_resource type="PackedScene" uid="uid://braudi3cdigxr" path="res://greenhouse_park_fbx_free/scene.gltf" id="1_7xust"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_7xust"]
+data = PackedVector3Array(-21.1, -1, 0, -0.00029999999, 81, 0, -0.00029999999, -1, 0, -21.1, -1, 0, -21.1, 81, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, 81, 0, 21.1, 81, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, -0.29999998, -21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, -0.00029999999, 81, -0.29999998, 21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, -1, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, -0.29999998, -21.1, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, 0, -0.00029999999, 81, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, 0, 21.1, 81, -0.29999998, 21.1, 81, 0, -21.1, -1, 0, -0.00029999999, -1, -0.29999998, -21.1, -1, -0.29999998, -21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, -1, -0.29999998, 21.1, -1, 0, -0.00029999999, -1, -0.29999998, -0.00029999999, -1, 0, 21.1, -1, 0, 21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, 81, 0, 21.1, -1, -0.29999998, 21.1, -1, 0, 21.1, 81, 0, 21.1, 81, -0.29999998, 21.1, -1, -0.29999998)
+
+[node name="Node3D" type="Node3D" unique_id=2121169341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1953739, -0.22500622, -0.3365574)
+
+[node name="Sketchfab_Scene" parent="." unique_id=1455987378 instance=ExtResource("1_7xust")]
+transform = Transform3D(0.7916929, 0, 0.61091924, 0, 1, 0, -0.61091924, 0, 0.7916929, -3.1708922, 0.3205005, -4.5299015)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0" parent_id_path=PackedInt32Array(1455987378, 281023488) index="0" unique_id=1984860857]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0/StaticBody3D" unique_id=95654183]
+shape = SubResource("ConcavePolygonShape3D_7xust")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Sketchfab_Scene" unique_id=538350977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022686958, 0, -0.0035972595)
+
+[node name="XROrogin3D" type="XROrigin3D" parent="." unique_id=1272416196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1703095, 1.9432261, -7.272706)
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrogin3D" unique_id=811970214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.943189, 0.90516114, -7.7453814)
+
+[node name="LeftHand" type="XRController3D" parent="XROrogin3D" unique_id=1852962061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0667783, 1.293168, 2.3841858e-07)
+tracker = &"left_hand"
+
+[node name="RightHand" type="XRController3D" parent="XROrogin3D" unique_id=1289115558]
+tracker = &"right_hand"
+
+[editable path="Sketchfab_Scene"]
