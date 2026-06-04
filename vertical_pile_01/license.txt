@@ -1,0 +1,11 @@
+Model Information:
+* title:	Vertical Pile #01
+* source:	https://sketchfab.com/3d-models/vertical-pile-01-2838b8dab8524943bd3004018d07966a
+* author:	vvcaz_ (https://sketchfab.com/vvcaz_)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Vertical Pile #01" (https://sketchfab.com/3d-models/vertical-pile-01-2838b8dab8524943bd3004018d07966a) by vvcaz_ (https://sketchfab.com/vvcaz_) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
