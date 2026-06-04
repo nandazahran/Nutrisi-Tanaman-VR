@@ -1,0 +1,11 @@
+Model Information:
+* title:	Blood Vessel
+* source:	https://sketchfab.com/3d-models/blood-vessel-5eb016b47434454eb764f4dc0a52f7ca
+* author:	International Medical University (IMU) e-Learning (https://sketchfab.com/elearning.imu)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Blood Vessel" (https://sketchfab.com/3d-models/blood-vessel-5eb016b47434454eb764f4dc0a52f7ca) by International Medical University (IMU) e-Learning (https://sketchfab.com/elearning.imu) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
