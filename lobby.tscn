@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://boiuxnt2xrhc"]
+
+[ext_resource type="Script" uid="uid://bm7nq7xusu8w3" path="res://lobby.gd" id="1_ein8w"]
+[ext_resource type="PackedScene" uid="uid://b8ubduf25s6ab" path="res://greenhouse_park_fbx_free/scene.gltf" id="1_ll2xe"]
+[ext_resource type="PackedScene" uid="uid://njx823gyk04n" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_hand.tscn" id="3_1gg6n"]
+[ext_resource type="PackedScene" uid="uid://ctltchlf2j2r4" path="res://addons/xr-simulator/XRSimulator.tscn" id="3_2wvic"]
+[ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="4_8ldoj"]
+[ext_resource type="PackedScene" uid="uid://raeeicvvindd" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_hand.tscn" id="4_x4164"]
+[ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="5_ein8w"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="6_ein8w"]
+[ext_resource type="Script" uid="uid://bgffemxl2jek1" path="res://portal_pindah.gd" id="9_gm5bj"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ll2xe"]
+data = PackedVector3Array(-21.1, -1, 0, -0.00029999999, 81, 0, -0.00029999999, -1, 0, -21.1, -1, 0, -21.1, 81, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, 81, 0, 21.1, 81, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, -0.29999998, -21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, -0.00029999999, 81, -0.29999998, 21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, -1, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, -0.29999998, -21.1, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, 0, -0.00029999999, 81, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, 0, 21.1, 81, -0.29999998, 21.1, 81, 0, -21.1, -1, 0, -0.00029999999, -1, -0.29999998, -21.1, -1, -0.29999998, -21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, -1, -0.29999998, 21.1, -1, 0, -0.00029999999, -1, -0.29999998, -0.00029999999, -1, 0, 21.1, -1, 0, 21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, 81, 0, 21.1, -1, -0.29999998, 21.1, -1, 0, 21.1, 81, 0, 21.1, 81, -0.29999998, 21.1, -1, -0.29999998)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8ldoj"]
+data = PackedVector3Array(-32, -32, 0, 32, 32, 0, 32, -32, 0, -32, -32, 0, -32, 32, 0, 32, 32, 0)
+
+[sub_resource type="Environment" id="Environment_ein8w"]
+ambient_light_source = 2
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 2.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g30ku"]
+
+[node name="Lobby" type="Node3D" unique_id=1844396492]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("1_ein8w")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1492820200 instance=ExtResource("1_ll2xe")]
+transform = Transform3D(0.75011104, 0, 0.66131186, 0, 1, 0, -0.66131186, 0, 0.75011104, 0, 0, 0)
+
+[node name="Floor_WetConcrete_0" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor" parent_id_path=PackedInt32Array(1492820200, 841042878) index="0" unique_id=729502852]
+transform = Transform3D(0.9999999, 0, -4.656613e-10, -2.9802322e-08, 0.9999999, -2.3283064e-10, -2.3283064e-10, -4.656613e-10, 0.99999994, 0.8983073, -14.975218, 0.005202856)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0" index="0" unique_id=1022522164]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0/StaticBody3D" unique_id=350186346]
+shape = SubResource("ConcavePolygonShape3D_ll2xe")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Ground/Ground_Grass_0" parent_id_path=PackedInt32Array(1492820200, 1510138021) index="0" unique_id=810850180]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Ground/Ground_Grass_0/StaticBody3D" unique_id=2004188562]
+shape = SubResource("ConcavePolygonShape3D_8ldoj")
+
+[node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=1034832794]
+transform = Transform3D(0.7321746, 3.290576e-10, 0.6811176, 2.3283064e-10, 1.0000007, 0, -0.6811171, 1.1887727e-11, 0.732175, 2.8077981, 0.97186625, 1)
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1833438540]
+transform = Transform3D(0.9991013, -0.023892878, -0.035014622, 0.023464385, 0.9996454, -0.012597845, 0.0353032, 0.011764926, 0.9993075, 0, 0, 0)
+
+[node name="LeftController" type="XRController3D" parent="XROrigin3D" unique_id=1244615324]
+tracker = &"left_hand"
+
+[node name="LeftHand" parent="XROrigin3D/LeftController" unique_id=2134396074 instance=ExtResource("3_1gg6n")]
+
+[node name="MovementDirect" parent="XROrigin3D/LeftController" unique_id=391111602 instance=ExtResource("4_8ldoj")]
+
+[node name="MovementTurn" parent="XROrigin3D/LeftController" unique_id=1704223126 instance=ExtResource("5_ein8w")]
+
+[node name="RightController" type="XRController3D" parent="XROrigin3D" unique_id=2037514372]
+tracker = &"right_hand"
+
+[node name="RightHand" parent="XROrigin3D/RightController" unique_id=376547343 instance=ExtResource("4_x4164")]
+
+[node name="MovementDirect" parent="XROrigin3D/RightController" unique_id=1749256440 instance=ExtResource("4_8ldoj")]
+
+[node name="MovementTurn" parent="XROrigin3D/RightController" unique_id=1605645652 instance=ExtResource("5_ein8w")]
+
+[node name="PlayerBody" parent="XROrigin3D" unique_id=1071943035 instance=ExtResource("6_ein8w")]
+
+[node name="XRSimulator" parent="." unique_id=1642356570 instance=ExtResource("3_2wvic")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1019971288]
+environment = SubResource("Environment_ein8w")
+
+[node name="PortalPindah" type="Area3D" parent="." unique_id=320299444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.62368, 0, -0.15913367)
+collision_layer = 65535
+collision_mask = 65535
+script = ExtResource("9_gm5bj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PortalPindah" unique_id=1084833768]
+shape = SubResource("BoxShape3D_g30ku")
+
+[editable path="Sketchfab_Scene"]
