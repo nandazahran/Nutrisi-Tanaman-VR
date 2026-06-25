@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://cefdtnp6pist4"]
 
-[ext_resource type="PackedScene" uid="uid://braudi3cdigxr" path="res://greenhouse_park_fbx_free/scene.gltf" id="1_7xust"]
+[ext_resource type="PackedScene" uid="uid://b8ubduf25s6ab" path="res://greenhouse_park_fbx_free/scene.gltf" id="1_7xust"]
+[ext_resource type="Script" uid="uid://d1ms6fudo01" path="res://portal_akar.gd" id="2_l5oxw"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_7xust"]
 data = PackedVector3Array(-21.1, -1, 0, -0.00029999999, 81, 0, -0.00029999999, -1, 0, -21.1, -1, 0, -21.1, 81, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, 81, 0, 21.1, -1, 0, -0.00029999999, 81, 0, 21.1, 81, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, -0.29999998, -21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, -0.00029999999, 81, -0.29999998, 21.1, -1, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, -1, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, -0.29999998, -21.1, 81, -0.29999998, -21.1, 81, 0, -21.1, -1, 0, -21.1, -1, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, -0.29999998, -0.00029999999, 81, 0, -21.1, 81, 0, -21.1, 81, -0.29999998, -0.00029999999, 81, 0, -0.00029999999, 81, -0.29999998, 21.1, 81, -0.29999998, -0.00029999999, 81, 0, 21.1, 81, -0.29999998, 21.1, 81, 0, -21.1, -1, 0, -0.00029999999, -1, -0.29999998, -21.1, -1, -0.29999998, -21.1, -1, 0, -0.00029999999, -1, 0, -0.00029999999, -1, -0.29999998, 21.1, -1, 0, -0.00029999999, -1, -0.29999998, -0.00029999999, -1, 0, 21.1, -1, 0, 21.1, -1, -0.29999998, -0.00029999999, -1, -0.29999998, 21.1, 81, 0, 21.1, -1, -0.29999998, 21.1, -1, 0, 21.1, 81, 0, 21.1, 81, -0.29999998, 21.1, -1, -0.29999998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sr7cb"]
+size = Vector3(7.2209473, 4.3358154, 8.768066)
 
 [node name="Node3D" type="Node3D" unique_id=2121169341]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1953739, -0.22500622, -0.3365574)
@@ -11,7 +15,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1953739, -0.22500622, -0.3
 [node name="Sketchfab_Scene" parent="." unique_id=1455987378 instance=ExtResource("1_7xust")]
 transform = Transform3D(0.7916929, 0, 0.61091924, 0, 1, 0, -0.61091924, 0, 0.7916929, -3.1708922, 0.3205005, -4.5299015)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0" parent_id_path=PackedInt32Array(1455987378, 281023488) index="0" unique_id=1984860857]
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0" parent_id_path=PackedInt32Array(1455987378, 1667506847) index="0" unique_id=1984860857]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/758f345faa094deb98ee34d7c5a320f7_fbx/RootNode/Floor/Floor_WetConcrete_0/StaticBody3D" unique_id=95654183]
 shape = SubResource("ConcavePolygonShape3D_7xust")
@@ -31,5 +35,12 @@ tracker = &"left_hand"
 
 [node name="RightHand" type="XRController3D" parent="XROrogin3D" unique_id=1289115558]
 tracker = &"right_hand"
+
+[node name="PortalAkar" type="Node3D" parent="." unique_id=570108097]
+script = ExtResource("2_l5oxw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PortalAkar" unique_id=162807610]
+transform = Transform3D(0.2916039, 0, -0.95653915, 0, 1, 0, 0.95653915, 0, 0.2916039, -4.671494, -0.1926781, -8.165258)
+shape = SubResource("BoxShape3D_sr7cb")
 
 [editable path="Sketchfab_Scene"]
