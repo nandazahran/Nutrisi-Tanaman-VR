@@ -11,13 +11,17 @@ config_version=5
 [application]
 
 config/name="VR_Project_GKV"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
 
 XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
+
+[dotnet]
+
+project/assembly_name="VR_Project_GKV"
 
 [editor_plugins]
 
